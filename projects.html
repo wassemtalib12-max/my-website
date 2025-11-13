@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مشاريعنا - Ninty Angel</title>
+    
+    <!-- الخطوط -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+       <div class="container header-container">
+           <div class="logo">
+    <a href="index.html">
+        <img src="images/Logo.png" alt="Ninty Angel Logo" class="logo-img">
+    </a>
+</div>
+            
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" data-translate="nav.home">الرئيسية</a></li>
+                    <li><a href="about.html" data-translate="nav.about">من نحن</a></li>
+                    <li><a href="services.html" data-translate="nav.services">خدماتنا</a></li>
+                    <li><a href="projects.html" class="active" data-translate="nav.projects">مشاريعنا</a></li>
+                    <li><a href="contact.html" data-translate="nav.contact">اتصل بنا</a></li>
+                </ul>
+                
+                <div class="language-dropdown">
+                    <div class="language-toggle">
+                        <i class="fas fa-globe"></i>
+                        <span data-translate="language">اللغة</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="language-options">
+                        <div class="language-option active" data-lang="ar">
+                            <span>العربية</span>
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <div class="language-option" data-lang="en">
+                            <span>English</span>
+                            <i class="fas fa-check"></i>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content">
+                <h1 data-translate="projects.title">مشاريعنا</h1>
+                <p data-translate="projects.subtitle">استعرض مجموعة من أبرز مشاريعنا التي نفخر بها</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects-section">
+        <div class="container">
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all" data-translate="projects.filterAll">جميع المشاريع</button>
+                <button class="filter-btn" data-filter="residential" data-translate="projects.filterResidential">سكني</button>
+                <button class="filter-btn" data-filter="commercial" data-translate="projects.filterCommercial">تجاري</button>
+                <button class="filter-btn" data-filter="interior" data-translate="projects.filterInterior">ديكور داخلي</button>
+                <button class="filter-btn" data-filter="landscape" data-translate="projects.filterLandscape">مناظر طبيعية</button>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card" data-category="residential">
+                    <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="مشروع فيلا سكنية" data-translate-alt="projects.project1Image">
+                    <div class="project-overlay">
+                        <h3 data-translate="projects.project1Title">فيلا سكنية فاخرة</h3>
+                        <p data-translate="projects.project1Desc">تصميم فيلا سكنية تجمع بين الفخامة والوظيفية</p>
+                        <button class="btn btn-outline view-project" data-project="1" data-translate="projects.viewDetails">عرض التفاصيل</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="commercial">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="مشروع مركز تجاري" data-translate-alt="projects.project2Image">
+                    <div class="project-overlay">
+                        <h3 data-translate="projects.project2Title">مركز تجاري حديث</h3>
+                        <p data-translate="projects.project2Desc">تصميم مركز تجاري يجمع بين الجمال والوظيفية</p>
+                        <button class="btn btn-outline view-project" data-project="2" data-translate="projects.viewDetails">عرض التفاصيل</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="مشروع ديكور داخلي" data-translate-alt="projects.project3Image">
+                    <div class="project-overlay">
+                        <h3 data-translate="projects.project3Title">مطبخ عصري</h3>
+                        <p data-translate="projects.project3Desc">تصميم ديكور داخلي لمطبخ عصري</p>
+                        <button class="btn btn-outline view-project" data-project="3" data-translate="projects.viewDetails">عرض التفاصيل</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="landscape">
+                    <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="مشروع حديقة منزلية" data-translate-alt="projects.project4Image">
+                    <div class="project-overlay">
+                        <h3 data-translate="projects.project4Title">حديقة منزلية</h3>
+                        <p data-translate="projects.project4Desc">تصميم حديقة منزلية مع مساحات للاسترخاء</p>
+                        <button class="btn btn-outline view-project" data-project="4" data-translate="projects.viewDetails">عرض التفاصيل</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="residential">
+                    <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="مشروع شقة سكنية" data-translate-alt="projects.project5Image">
+                    <div class="project-overlay">
+                        <h3 data-translate="projects.project5Title">شقة سكنية عصرية</h3>
+                        <p data-translate="projects.project5Desc">تصميم شقة سكنية تجمع بين الأناقة والعمليّة</p>
+                        <button class="btn btn-outline view-project" data-project="5" data-translate="projects.viewDetails">عرض التفاصيل</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="مشروع صالة معيشة" data-translate-alt="projects.project6Image">
+                    <div class="project-overlay">
+                        <h3 data-translate="projects.project6Title">صالة معيشة فاخرة</h3>
+                        <p data-translate="projects.project6Desc">تصميم ديكور داخلي لصالة معيشة عصرية</p>
+                        <button class="btn btn-outline view-project" data-project="6" data-translate="projects.viewDetails">عرض التفاصيل</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modals -->
+    <div id="projectModal1" class="project-modal">
+        <div class="modal-content">
+            <div class="modal-close">&times;</div>
+            <div class="modal-body">
+                <h2 data-translate="projects.modal1Title">فيلا سكنية فاخرة</h2>
+                <p data-translate="projects.modal1Desc">تصميم معماري مبتكر لفيلا سكنية فاخرة تتكون من 3 طوابق مع حديقة خاصة ومسابح. تم التركيز على توفير الخصوصية مع الاستفادة القصوى من المساحات والإضاءة الطبيعية.</p>
+                <div class="project-gallery">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="واجهة الفيلا">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="الصالة الرئيسية">
+                    </div>
+                </div>
+                <h3 data-translate="projects.features">مميزات المشروع:</h3>
+                <ul>
+                    <li data-translate="projects.modal1Feature1">تصميم عصري يجمع بين الفخامة والوظيفية</li>
+                    <li data-translate="projects.modal1Feature2">استغلال أمثل للمساحات والإضاءة الطبيعية</li>
+                    <li data-translate="projects.modal1Feature3">حديقة خاصة مع مسابح ومناطق للاسترخاء</li>
+                    <li data-translate="projects.modal1Feature4">مواد بناء عالية الجودة وصديقة للبيئة</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="section cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-translate="projects.ctaTitle">مستعد لبدء مشروعك القادم؟</h2>
+                <p data-translate="projects.ctaSubtitle">لنعمل معاً على تحويل رؤيتك إلى واقع ملموس</p>
+                <a href="contact.html" class="btn" data-translate="projects.ctaButton">ابدأ مشروعك الآن</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/966555174586" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <h2>Ninty <span>Angel</span></h2>
+                    </div>
+                    <p data-translate="footer.about">مكتب عاونية للتصاميم المعمارية الاحترافية، نتميز بالحلول المعمارية الإبداعية الكلاسيكية والحديثة.</p>
+                    <div class="social-links">
+                        <a href="#" title="إنستغرام"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="تويتر"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="سناب شات"><i class="fab fa-snapchat-ghost"></i></a>
+                        <a href="#" title="تيك توك"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3 data-translate="footer.links1">روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html" data-translate="nav.home">الرئيسية</a></li>
+                        <li><a href="about.html" data-translate="nav.about">من نحن</a></li>
+                        <li><a href="services.html" data-translate="nav.services">خدماتنا</a></li>
+                        <li><a href="projects.html" data-translate="nav.projects">مشاريعنا</a></li>
+                        <li><a href="contact.html" data-translate="nav.contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3 data-translate="footer.links2">خدماتنا</h3>
+                    <ul>
+                        <li><a href="services.html" data-translate="service1.title">تصميم المباني والمشآت</a></li>
+                        <li><a href="services.html" data-translate="service2.title">تخطيط المساحات الداخلية</a></li>
+                        <li><a href="services.html" data-translate="service3.title">تصميم اللاندسكيب</a></li>
+                        <li><a href="services.html" data-translate="service4.title">تصميم الديكور الداخلي</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3 data-translate="footer.contact">معلومات الاتصال</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +966 55 517 4586</li>
+                        <li><i class="fas fa-envelope"></i> qaedatalamid@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> المملكة العربية السعودية</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p data-translate="footer.copyright">جميع الحقوق محفوظة &copy; 2023 Ninty Angel</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/language.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/projects.js"></script>
+</body>
+</html>

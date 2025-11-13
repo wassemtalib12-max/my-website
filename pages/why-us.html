@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>لماذا نحن - قاعدة الأعمدةالهندسية</title>
+    <meta
+      name="description"
+      content="نتميز بمجموعة من المزايا التي تجعلنا الخيار الأمثل لمشاريعك"
+    />
+
+    <!-- الخطوط -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+
+    <style>
+      .advantages-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        margin-top: 50px;
+      }
+
+      .advantage-card {
+        background: var(--white);
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: var(--shadow);
+        text-align: center;
+        transition: var(--transition);
+      }
+
+      .advantage-card:hover {
+        transform: translateY(-10px);
+      }
+
+      .advantage-icon {
+        width: 70px;
+        height: 70px;
+        background: var(--primary-color);
+        color: var(--white);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 20px;
+        font-size: 1.5rem;
+      }
+
+      .stats-section {
+        background: linear-gradient(
+          135deg,
+          var(--primary-color) 0%,
+          var(--secondary-color) 100%
+        );
+        color: var(--white);
+        padding: 80px 0;
+        text-align: center;
+      }
+
+      .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 30px;
+        margin-top: 50px;
+      }
+
+      .stat-item h3 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+        font-weight: 700;
+      }
+
+      .process-steps {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        margin-top: 50px;
+      }
+
+      .process-step {
+        text-align: center;
+        padding: 30px 20px;
+        background: var(--white);
+        border-radius: 10px;
+        box-shadow: var(--shadow);
+        position: relative;
+      }
+
+      .step-number {
+        width: 50px;
+        height: 50px;
+        background: var(--primary-color);
+        color: var(--white);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin: 0 auto 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="container header-container">
+        <div class="logo">
+          <a href="../index.html">
+            <img src="../images/Logo.png" alt="قاعدة الأعمدةالهندسية" />
+          </a>
+        </div>
+
+        <div class="mobile-toggle">
+          <i class="fas fa-bars"></i>
+        </div>
+
+        <nav class="nav-menu">
+          <ul>
+            <li>
+              <a href="../index.html" data-translate="nav.home">الرئيسية</a>
+            </li>
+            <li><a href="about.html" data-translate="nav.about">من نحن</a></li>
+            <li>
+              <a href="services.html" data-translate="nav.services">خدماتنا</a>
+            </li>
+            <li>
+              <a href="why-us.html" class="active" data-translate="nav.why-us"
+                >لماذا نحن</a
+              >
+            </li>
+            <li>
+              <a href="projects.html" data-translate="nav.projects">مشاريعنا</a>
+            </li>
+            <li>
+              <a href="contact.html" data-translate="nav.contact">اتصل بنا</a>
+            </li>
+          </ul>
+
+          <div class="language-switcher">
+            <button data-lang="ar" class="active">العربية</button>
+            <button data-lang="en">English</button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Page Header -->
+    <section
+      class="hero"
+      style="
+        padding: 150px 0 80px;
+        background: linear-gradient(
+          135deg,
+          rgba(30, 58, 95, 0.2) 0%,
+          rgba(44, 82, 130, 0.2) 100%
+        );
+      "
+    >
+      <div class="container">
+        <div class="hero-text" style="text-align: center">
+          <h1 data-translate="whyus.title">لماذا قاعدة الأعمدةالهندسية</h1>
+          <p data-translate="whyus.subtitle">
+            نتميز بمجموعة من المزايا التي تجعلنا الخيار الأمثل لمشاريعك
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Us Content -->
+    <section class="section why-us">
+      <div class="container">
+        <div class="why-us-content">
+          <div class="why-us-text">
+            <h2 data-translate="whyus.heading">
+              لماذا تختار قاعدة الأعمدةالهندسية؟
+            </h2>
+            <ul>
+              <li data-translate="whyus.point1">
+                فريق من المهندسين المحترفين ذوي الخبرات والأذواق المتنوعة، مدفوع
+                بالشغف والطموح العالي ويمتلك كفاءة وثقة كبيرة
+              </li>
+              <li data-translate="whyus.point2">
+                نهتم بعمق بأصغر التفاصيل، مؤمنين بأنها السر الذي يجعل عملنا
+                متميزًا ومختلفًا باستمرار
+              </li>
+              <li data-translate="whyus.point3">
+                نجمع بين أفكار وأذواق العميل والاحترافية لتقديم تصاميم عصرية
+                ومناسبة
+              </li>
+              <li data-translate="whyus.point4">
+                لا نقلق بشأن الالتزام بالمواعيد النهائية لأننا حريصون جدًا على
+                تسليم المشاريع في الوقت المحدد
+              </li>
+              <li data-translate="whyus.point5">
+                نفكر خارج الصندوق مع احترامه أيضًا
+              </li>
+            </ul>
+          </div>
+          <div class="why-us-image">
+            <img
+              src="https://hosoonalawael.com/wp-content/uploads/2024/04/Building-safety-bro.svg"
+              alt="لماذا نحن"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Advantages Section -->
+    <section class="section" style="background-color: var(--light-color)">
+      <div class="container">
+        <div class="section-title">
+          <h2>مزايانا</h2>
+          <p>ما يميزنا عن الآخرين</p>
+        </div>
+
+        <div class="advantages-grid">
+          <div class="advantage-card">
+            <div class="advantage-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <h3>فريق متكامل</h3>
+            <p>
+              فريق متكامل من المهندسين والمصممين ذوي الخبرة في مختلف التخصصات
+              المعمارية
+            </p>
+          </div>
+
+          <div class="advantage-card">
+            <div class="advantage-icon">
+              <i class="fas fa-lightbulb"></i>
+            </div>
+            <h3>حلول مبدعة</h3>
+            <p>
+              نقدم حلولاً إبداعية تجمع بين الجمال والوظيفية والابتكار في التصميم
+            </p>
+          </div>
+
+          <div class="advantage-card">
+            <div class="advantage-icon">
+              <i class="fas fa-award"></i>
+            </div>
+            <h3>جودة عالية</h3>
+            <p>
+              نلتزم بأعلى معايير الجودة في جميع مراحل العمل من التصميم إلى
+              التنفيذ
+            </p>
+          </div>
+
+          <div class="advantage-card">
+            <div class="advantage-icon">
+              <i class="fas fa-clock"></i>
+            </div>
+            <h3>التزام بالتوقيت</h3>
+            <p>
+              نحرص على تسليم المشاريع في الوقت المحدد مع الحفاظ على أعلى معايير
+              الجودة
+            </p>
+          </div>
+
+          <div class="advantage-card">
+            <div class="advantage-icon">
+              <i class="fas fa-handshake"></i>
+            </div>
+            <h3>شراكة حقيقية</h3>
+            <p>
+              نعمل كشريك حقيقي مع عملائنا من خلال التواصل المستمر والشفافية
+              الكاملة
+            </p>
+          </div>
+
+          <div class="advantage-card">
+            <div class="advantage-icon">
+              <i class="fas fa-tools"></i>
+            </div>
+            <h3>أحدث التقنيات</h3>
+            <p>
+              نستخدم أحدث البرامج والتقنيات في التصميم والتنفيذ لضمان أفضل
+              النتائج
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="section-title">
+          <h2 style="color: var(--white)">أرقامنا تتحدث</h2>
+          <p style="color: rgba(255, 255, 255, 0.8)">
+            إنجازاتنا وخبراتنا على أرض الواقع
+          </p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-item">
+            <h3>50+</h3>
+            <p>مشروع مكتمل</p>
+          </div>
+
+          <div class="stat-item">
+            <h3>15+</h3>
+            <p>سنة خبرة</p>
+          </div>
+
+          <div class="stat-item">
+            <h3>100%</h3>
+            <p>عملاء راضون</p>
+          </div>
+
+          <div class="stat-item">
+            <h3>30+</h3>
+            <p>جائزة وتكريم</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>نهجنا في العمل</h2>
+          <p>طريقة عمل منظمة تضمن نجاح مشروعك</p>
+        </div>
+
+        <div class="process-steps">
+          <div class="process-step">
+            <div class="step-number">1</div>
+            <h3>فهم العميل</h3>
+            <p>نستمع بعناية لمتطلباتك وأفكارك ونطلع على احتياجاتك بالتفصيل</p>
+          </div>
+
+          <div class="process-step">
+            <div class="step-number">2</div>
+            <h3>التخطيط والتصميم</h3>
+            <p>نطور تصاميم مبتكرة تلبي احتياجاتك وتتفق مع رؤيتك وميزانيتك</p>
+          </div>
+
+          <div class="process-step">
+            <div class="step-number">3</div>
+            <h3>التنفيذ والمتابعة</h3>
+            <p>نشرف على التنفيذ بدقة مع المتابعة المستمرة وضمان الجودة</p>
+          </div>
+
+          <div class="process-step">
+            <div class="step-number">4</div>
+            <h3>التسليم والدعم</h3>
+            <p>نسلم المشروع في الوقت المحدد ونقدم الدعم اللازم بعد التسليم</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section contact" style="padding: 60px 0">
+      <div class="container">
+        <div class="section-title">
+          <h2>جاهزون للبدء؟</h2>
+          <p>اتصل بنا اليوم واسمح لنا بتحويل رؤيتك إلى واقع</p>
+        </div>
+        <div style="text-align: center">
+          <a href="contact.html" class="btn">ابدأ مشروعك الآن</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-about">
+            <div class="footer-logo">
+              <img src="../images/Logo.png" alt="قاعدة الأعمدةالهندسية" />
+            </div>
+            <p data-translate="footer.about">
+              قاعدة الأعمدةالهندسية مكتب التصاميم المعمارية يقدم حلولاً معمارية
+              كلاسيكية وعصرية، يبدع أعمالاً إبداعية ومعاصرة تناسب ذوقك وتحترم
+              مساحتك.
+            </p>
+            <div class="social-links">
+              <a href="https://www.instagram.com/hosoon_alawael" target="_blank"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="https://twitter.com/hosoonalawael" target="_blank"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="https://www.tiktok.com/@hosoonalawael" target="_blank"
+                ><i class="fab fa-tiktok"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-links">
+            <h3 data-translate="footer.important">روابط مهمة</h3>
+            <ul>
+              <li>
+                <a href="../index.html" data-translate="nav.home">الرئيسية</a>
+              </li>
+              <li>
+                <a href="about.html" data-translate="nav.about">من نحن</a>
+              </li>
+              <li>
+                <a href="projects.html" data-translate="nav.projects"
+                  >مشاريعنا</a
+                >
+              </li>
+              <li>
+                <a href="contact.html" data-translate="nav.contact">اتصل بنا</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-links">
+            <h3 data-translate="nav.services">خدماتنا</h3>
+            <ul>
+              <li>
+                <a href="services.html" data-translate="service1.title"
+                  >تصميم المباني والمنشآت</a
+                >
+              </li>
+              <li>
+                <a href="services.html" data-translate="service2.title"
+                  >تخطيط المساحات الداخلية</a
+                >
+              </li>
+              <li>
+                <a href="services.html" data-translate="service3.title"
+                  >تصميم الديكور الداخلي</a
+                >
+              </li>
+              <li>
+                <a href="services.html" data-translate="service4.title"
+                  >تصميم المناظر الطبيعية</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-links">
+            <h3 data-translate="nav.contact">اتصل بنا</h3>
+            <ul>
+              <li><i class="fas fa-phone-alt"></i> +966535810809</li>
+              <li><i class="fas fa-envelope"></i> info@hosoonalawael.com</li>
+              <li>
+                <i class="fas fa-map-marker-alt"></i> المملكة العربية السعودية
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p data-translate="footer.copyright">
+            جميع الحقوق محفوظة شركة قاعدة الأعمدةالهندسية © 2025
+          </p>
+          <p>
+            <span data-translate="footer.powered">Powered by:</span>
+            <span style="color: #38b2ac">Alwadi Tech</span>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../js/language.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

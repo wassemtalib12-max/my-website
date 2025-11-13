@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ninty Angel - مكتب عاونية للتصاميم المعمارية</title>
+    
+    <!-- الخطوط -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+           <div class="logo">
+    <a href="index.html">
+        <img src="images/Logo.png" alt="Ninty Angel Logo" class="logo-img">
+    </a>
+</div>
+
+            
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="active" data-translate="nav.home">الرئيسية</a></li>
+                    <li><a href="about.html" data-translate="nav.about">من نحن</a></li>
+                    <li><a href="services.html" data-translate="nav.services">خدماتنا</a></li>
+                    <li><a href="projects.html" data-translate="nav.projects">مشاريعنا</a></li>
+                    <li><a href="contact.html" data-translate="nav.contact">اتصل بنا</a></li>
+                </ul>
+                
+                <div class="language-dropdown">
+                    <div class="language-toggle">
+                        <i class="fas fa-globe"></i>
+                        <span data-translate="language">اللغة</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="language-options">
+                        <div class="language-option active" data-lang="ar">
+                            <span>العربية</span>
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <div class="language-option" data-lang="en">
+                            <span>English</span>
+                            <i class="fas fa-check"></i>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1 data-translate="hero.title">مكتب عاونية Ninty Angel للتصاميم المعمارية الاحترافية</h1>
+                <p data-translate="hero.subtitle">نصنع لك أعمال وحلول إبداعية وعصرية تليق بذوقك وتحترم مساحتك. يشرف على مشروعك مجموعة من المهندسين المحترفين والشفوفين لإنتاج لوحة فنية وحلول إبداعية ترضيك وتخاطب خيالك.</p>
+                <div class="hero-buttons">
+                    <a href="services.html" class="btn" data-translate="hero.button1">خدماتنا</a>
+                    <a href="contact.html" class="btn btn-outline" data-translate="hero.button2">اتصل بنا</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="تصميم معماري" data-translate-alt="hero.image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section features">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-translate="features.title">لماذا تختار Ninty Angel؟</h2>
+                <p data-translate="features.subtitle">نتميز بمجموعة من المزايا التي تجعلنا الخيار الأمثل لمشاريعك</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 data-translate="feature1.title">فريق محترف</h3>
+                    <p data-translate="feature1.desc">فريق من المهندسين المحترفين مختلفي الخبرات والأذواق، أصحاب شغف وطموح عالي</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 data-translate="feature2.title">الاهتمام بالتفاصيل</h3>
+                    <p data-translate="feature2.desc">نعتمد بالتفاصيل الصغيرة جداً ونؤمن أنها السر الذي يجعل من عملنا مميز</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 data-translate="feature3.title">الالتزام بالمواعيد</h3>
+                    <p data-translate="feature3.desc">لا نقلق من الإلتزام بالمواعيد فنحن حريصون جداً على تسليم الأعمال في مواعيدها</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 data-translate="feature4.title">إبداع خارج الصندوق</h3>
+                    <p data-translate="feature4.desc">نفكر خارج الصندوق وتحترم الصندوق أيضاً، ندمج خيال العميل مع احترافية الفريق</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-translate="cta.title">مستعد لبدء مشروعك؟</h2>
+                <p data-translate="cta.subtitle">لنتحدث عن رؤيتك ونحولها إلى واقع ملموس</p>
+                <a href="contact.html" class="btn" data-translate="cta.button">ابدأ مشروعك الآن</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/966555174586" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <h2>Ninty <span>Angel</span></h2>
+                    </div>
+                    <p data-translate="footer.about">مكتب عاونية للتصاميم المعمارية الاحترافية، نتميز بالحلول المعمارية الإبداعية الكلاسيكية والحديثة.</p>
+                    <div class="social-links">
+                        <a href="#" title="إنستغرام"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="تويتر"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="سناب شات"><i class="fab fa-snapchat-ghost"></i></a>
+                        <a href="#" title="تيك توك"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3 data-translate="footer.links1">روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html" data-translate="nav.home">الرئيسية</a></li>
+                        <li><a href="about.html" data-translate="nav.about">من نحن</a></li>
+                        <li><a href="services.html" data-translate="nav.services">خدماتنا</a></li>
+                        <li><a href="projects.html" data-translate="nav.projects">مشاريعنا</a></li>
+                        <li><a href="contact.html" data-translate="nav.contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3 data-translate="footer.links2">خدماتنا</h3>
+                    <ul>
+                        <li><a href="services.html" data-translate="service1.title">تصميم المباني والمشآت</a></li>
+                        <li><a href="services.html" data-translate="service2.title">تخطيط المساحات الداخلية</a></li>
+                        <li><a href="services.html" data-translate="service3.title">تصميم اللاندسكيب</a></li>
+                        <li><a href="services.html" data-translate="service4.title">تصميم الديكور الداخلي</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3 data-translate="footer.contact">معلومات الاتصال</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +966 55 517 4586</li>
+                        <li><i class="fas fa-envelope"></i> qaedatalamid@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> المملكة العربية السعودية</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p data-translate="footer.copyright">جميع الحقوق محفوظة &copy; 2023 Ninty Angel</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/language.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

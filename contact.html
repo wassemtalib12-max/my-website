@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا - Ninty Angel</title>
+    
+    <!-- الخطوط -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+           <div class="logo">
+    <a href="index.html">
+        <img src="images/Logo.png" alt="Ninty Angel Logo" class="logo-img">
+    </a>
+</div>
+            
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" data-translate="nav.home">الرئيسية</a></li>
+                    <li><a href="about.html" data-translate="nav.about">من نحن</a></li>
+                    <li><a href="services.html" data-translate="nav.services">خدماتنا</a></li>
+                    <li><a href="projects.html" data-translate="nav.projects">مشاريعنا</a></li>
+                    <li><a href="contact.html" class="active" data-translate="nav.contact">اتصل بنا</a></li>
+                </ul>
+                
+                <div class="language-dropdown">
+                    <div class="language-toggle">
+                        <i class="fas fa-globe"></i>
+                        <span data-translate="language">اللغة</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="language-options">
+                        <div class="language-option active" data-lang="ar">
+                            <span>العربية</span>
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <div class="language-option" data-lang="en">
+                            <span>English</span>
+                            <i class="fas fa-check"></i>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content">
+                <h1 data-translate="contact.title">اتصل بنا</h1>
+                <p data-translate="contact.subtitle">نحن هنا لمساعدتك في تحقيق رؤيتك المعمارية</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section">
+        <div class="container">
+            <div class="contact-methods">
+                <div class="contact-method">
+                    <i class="fas fa-phone-alt"></i>
+                    <h3 data-translate="contact.phoneTitle">اتصل بنا</h3>
+                    <p>+966 55 517 4586</p>
+                    <p data-translate="contact.phoneDesc">متاح 24/7</p>
+                </div>
+                
+                <div class="contact-method">
+                    <i class="fas fa-envelope"></i>
+                    <h3 data-translate="contact.emailTitle">البريد الإلكتروني</h3>
+                    <p>qaedatalamid@gmail.com</p>
+                    <p data-translate="contact.emailDesc">سنرد خلال 24 ساعة</p>
+                </div>
+                
+                <div class="contact-method">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3 data-translate="contact.locationTitle">الموقع</h3>
+                    <p data-translate="contact.location">المملكة العربية السعودية</p>
+                    <p data-translate="contact.locationDesc">زيارة المكتب بموعد مسبق</p>
+                </div>
+                
+                <div class="contact-method">
+                    <i class="fas fa-clock"></i>
+                    <h3 data-translate="contact.hoursTitle">ساعات العمل</h3>
+                    <p data-translate="contact.workDays">الأحد - الخميس</p>
+                    <p>8:00 ص - 5:00 م</p>
+                </div>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2 data-translate="contact.heading">فكر في التغيير!</h2>
+                    <p data-translate="contact.text">اتصل بنا اليوم لمناقشة مشروعك واستشارة مجانية من فريقنا المتخصص</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+966 55 517 4586</span>
+                        </div>
+                        
+                        <div class="contact-detail">
+                            <i class="fas fa-envelope"></i>
+                            <span>qaedatalamid@gmail.com</span>
+                        </div>
+                        
+                        <div class="contact-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span data-translate="contact.location">المملكة العربية السعودية</span>
+                        </div>
+                    </div>
+                    
+                    <div class="business-hours">
+                        <h3 data-translate="contact.hoursTitle">ساعات العمل</h3>
+                        <ul class="hours-list">
+                            <li>
+                                <span data-translate="contact.workDays">الأحد - الخميس</span>
+                                <span>8:00 ص - 5:00 م</span>
+                            </li>
+                            <li>
+                                <span data-translate="contact.friday">الجمعة</span>
+                                <span data-translate="contact.off">إجازة</span>
+                            </li>
+                            <li>
+                                <span data-translate="contact.saturday">السبت</span>
+                                <span data-translate="contact.off">إجازة</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" title="إنستغرام"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="تويتر"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="سناب شات"><i class="fab fa-snapchat-ghost"></i></a>
+                        <a href="#" title="تيك توك"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name" data-translate="contact.formName">الاسم الكامل</label>
+                            <input type="text" id="name" class="form-control" required data-translate-placeholder="contact.namePlaceholder">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" data-translate="contact.formEmail">البريد الإلكتروني</label>
+                            <input type="email" id="email" class="form-control" required data-translate-placeholder="contact.emailPlaceholder">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone" data-translate="contact.formPhone">رقم الهاتف</label>
+                            <div class="phone-input-container">
+                                <div class="country-flag">
+                                    <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MjAgMzYwIj48cGF0aCBmaWxsPSIjMDA2YzM5IiBkPSJNMCAwaDcyMHYzNjBIMHoiLz48cGF0aCBmaWxsPSIjZmZmIiBkPSJtMjE2LjY3IDE4MCA0OC41OC0zNS4yN0gyMTYuNjd2MzUuMjdoNDguNTh6Ii8+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTI2NS4yNSAxNDQuNzNoLTQ4LjU4djM1LjI3aDQ4LjU4eiIvPjx0ZXh0IHg9IjI2NSIgeT0iMTY1IiBmaWxsPSIjMDA2YzM5IiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPuKIqzwvdGV4dD48L3N2Zz4=" alt="السعودية">
+                                    <span>+966</span>
+                                </div>
+                                <input type="tel" id="phone" class="form-control" required 
+                                       data-translate-placeholder="contact.phonePlaceholder"
+                                       pattern="[0-9]{9}" 
+                                       title="يرجى إدخال رقم هاتف سعودي صحيح (9 أرقام)"
+                                       maxlength="9">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service" data-translate="contact.formService">نوع الخدمة المطلوبة</label>
+                            <select id="service" class="form-control">
+                                <option value="" data-translate="contact.selectService">اختر الخدمة</option>
+                                <option value="building-design" data-translate="service1.title">تصميم المباني والمنشآت</option>
+                                <option value="interior-planning" data-translate="service2.title">تخطيط المساحات الداخلية</option>
+                                <option value="interior-decoration" data-translate="service3.title">تصميم الديكور الداخلي</option>
+                                <option value="landscape" data-translate="service4.title">تصميم المناظر الطبيعية</option>
+                                <option value="consultation" data-translate="service6.title">الاستشارات التقنية والهندسية</option>
+                                <option value="project-management" data-translate="service5.title">إدارة المشاريع</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" data-translate="contact.formMessage">الرسالة</label>
+                            <textarea id="message" class="form-control" required data-translate-placeholder="contact.messagePlaceholder"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn" data-translate="contact.formButton">إرسال الرسالة</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3623.396332397399!2d46.67541557556745!3d24.725812478076785!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2ee3a75e96c5a5%3A0xfc7d5dba5a0b8b4f!2sRiyadh%2C%20Saudi%20Arabia!5e0!3m2!1sen!2s!4v1712089501169!5m2!1sen!2s" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/966555174586" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <h2>Ninty <span>Angel</span></h2>
+                    </div>
+                    <p data-translate="footer.about">مكتب عاونية للتصاميم المعمارية الاحترافية، نتميز بالحلول المعمارية الإبداعية الكلاسيكية والحديثة.</p>
+                    <div class="social-links">
+                        <a href="#" title="إنستغرام"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="تويتر"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="سناب شات"><i class="fab fa-snapchat-ghost"></i></a>
+                        <a href="#" title="تيك توك"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3 data-translate="footer.links1">روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html" data-translate="nav.home">الرئيسية</a></li>
+                        <li><a href="about.html" data-translate="nav.about">من نحن</a></li>
+                        <li><a href="services.html" data-translate="nav.services">خدماتنا</a></li>
+                        <li><a href="projects.html" data-translate="nav.projects">مشاريعنا</a></li>
+                        <li><a href="contact.html" data-translate="nav.contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3 data-translate="footer.links2">خدماتنا</h3>
+                    <ul>
+                        <li><a href="services.html" data-translate="service1.title">تصميم المباني والمشآت</a></li>
+                        <li><a href="services.html" data-translate="service2.title">تخطيط المساحات الداخلية</a></li>
+                        <li><a href="services.html" data-translate="service3.title">تصميم اللاندسكيب</a></li>
+                        <li><a href="services.html" data-translate="service4.title">تصميم الديكور الداخلي</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3 data-translate="footer.contact">معلومات الاتصال</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +966 55 517 4586</li>
+                        <li><i class="fas fa-envelope"></i> qaedatalamid@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i data-translate="contact.location">المملكة العربية السعودية</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p data-translate="footer.copyright">جميع الحقوق محفوظة &copy; 2023 Ninty Angel</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/language.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>
