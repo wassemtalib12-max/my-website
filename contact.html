@@ -16,16 +16,17 @@
     <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/contact.css">
 </head>
 <body>
     <!-- Header -->
     <header>
         <div class="container header-container">
-           <div class="logo">
-    <a href="index.html">
-        <img src="images/Logo.png" alt="Ninty Angel Logo" class="logo-img">
-    </a>
-</div>
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/Logo.png" alt="Ninty Angel Logo" class="logo-img">
+                </a>
+            </div>
             
             <div class="mobile-toggle">
                 <i class="fas fa-bars"></i>
@@ -181,7 +182,7 @@
                         
                         <div class="form-group">
                             <label for="service" data-translate="contact.formService">نوع الخدمة المطلوبة</label>
-                            <select id="service" class="form-control">
+                            <select id="service" class="form-control" required>
                                 <option value="" data-translate="contact.selectService">اختر الخدمة</option>
                                 <option value="building-design" data-translate="service1.title">تصميم المباني والمنشآت</option>
                                 <option value="interior-planning" data-translate="service2.title">تخطيط المساحات الداخلية</option>
@@ -194,7 +195,7 @@
                         
                         <div class="form-group">
                             <label for="message" data-translate="contact.formMessage">الرسالة</label>
-                            <textarea id="message" class="form-control" required data-translate-placeholder="contact.messagePlaceholder"></textarea>
+                            <textarea id="message" class="form-control" required rows="6" data-translate-placeholder="contact.messagePlaceholder"></textarea>
                         </div>
                         
                         <button type="submit" class="btn" data-translate="contact.formButton">إرسال الرسالة</button>
